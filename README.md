@@ -12,12 +12,12 @@
 ---
 
 ### 🎮 Featured Projects
-* **[Rainbow Rage](https://google.com)** — Fast-paced 2D/3D platformer focused on explosive game feel and visual feedback.
-* **[Oakveil](https://google.com)** — 3D puzzle game built in Unity exploring quaternions, shaders, and atmospheric environments.
+* **[Rainbow Rage](https://sites.google.com/view/florianmajcher-portfolio/rainbow-rage?authuser=0)** ([Code](https://github.com)) — Fast-paced 2D/3D platformer focused on explosive game feel and visual feedback.
+* **[Oakveil](https://sites.google.com/view/florianmajcher-portfolio/oakveil?authuser=0)** ([Code](https://github.com)) — 3D puzzle game built in Unity exploring quaternions, shaders, and atmospheric environments.
 * **[Count Death](https://itch.io)** — Shooter set in Helheim.
 
 ---
 
 ### 🌐 Links
-* 🎨 **[Portfolio](https://google.com)**
-* 🕹️ **[itch.io](https://itch.io)**
+* 🎨 **[Portfolio](https://sites.google.com/view/florianmajcher-portfolio/home?authuser=0)**
+* 🕹️ **[itch.io](https://haitowo.itch.io/)**
