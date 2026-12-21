@@ -12,9 +12,9 @@
 ---
 
 ### 🎮 Featured Projects
-* **[Rainbow Rage](https://sites.google.com/view/florianmajcher-portfolio/rainbow-rage?authuser=0)** ([Code](https://github.com)) — Fast-paced 2D/3D platformer focused on explosive game feel and visual feedback.
-* **[Oakveil](https://sites.google.com/view/florianmajcher-portfolio/oakveil?authuser=0)** ([Code](https://github.com)) — 3D puzzle game built in Unity exploring quaternions, shaders, and atmospheric environments.
-* **[Count Death](https://itch.io)** — Shooter set in Helheim.
+* **[Rainbow Rage](https://sites.google.com/view/florianmajcher-portfolio/rainbow-rage?authuser=0)** ([Code](https://github.com/Haitowo/PLATFORMER_2025)) — Fast-paced 2D/3D platformer focused on explosive game feel and visual feedback.
+* **[Oakveil](https://sites.google.com/view/florianmajcher-portfolio/oakveil?authuser=0)** ([Code](https://github.com/Haitowo/RUSH_2025)) — 3D puzzle game built in Unity exploring quaternions, shaders, and atmospheric environments.
+* **[Count Death](https://unbocal.itch.io/gmtk-jam-2026)** — Shooter set in Helheim.
 
 ---
 
