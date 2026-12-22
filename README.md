@@ -1,6 +1,6 @@
 # Hi there, I'm Florian MAJCHER 👋
 
-**Game Dev based in Paris.** — Student at **ISART DIGITAL - Paris**, working on becoming a **Technical Artist / VFX Programmer**.
+**Game Dev.** — Student at **ISART DIGITAL - Paris**, working on becoming a **Technical Artist / VFX Programmer**.
 
 ---
 
